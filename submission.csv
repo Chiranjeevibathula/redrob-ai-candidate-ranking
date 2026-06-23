@@ -1,0 +1,101 @@
+candidate_id,rank,score,reasoning
+CAND_0077337,1,1.021803,Staff Machine Learning Engineer with 7.0 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0046064,2,1.016704,Senior NLP Engineer with 8.9 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0081846,3,1.016654,Lead AI Engineer with 6.7 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0088025,4,1.014931,Staff Machine Learning Engineer with 8.6 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0007009,5,0.988131,Recommendation Systems Engineer with 7.9 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0055905,6,0.982605,Senior Machine Learning Engineer with 8.1 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0064326,7,0.961390,Search Engineer with 7.6 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0080766,8,0.961056,Staff Machine Learning Engineer with 8.8 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0086022,9,0.959849,Senior Applied Scientist with 5.3 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0002025,10,0.956613,Senior AI Engineer with 5.9 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0071974,11,0.955473,Senior AI Engineer with 7.8 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0018499,12,0.952812,Senior Machine Learning Engineer with 7.2 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0037944,13,0.945868,Senior Data Scientist with 4.9 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0011162,14,0.942620,Recommendation Systems Engineer with 5.8 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0095528,15,0.935665,Senior Data Scientist with 5.3 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0030031,16,0.926279,AI Engineer with 5.7 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0011687,17,0.922906,Senior NLP Engineer with 7.8 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0030953,18,0.918977,Search Engineer with 7.8 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0079387,19,0.914967,AI Engineer with 6.9 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0008425,20,0.911036,Senior NLP Engineer with 7.8 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0068811,21,0.905921,Applied ML Engineer with 8.0 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0068351,22,0.904536,Lead AI Engineer with 6.4 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0041669,23,0.904122,Recommendation Systems Engineer with 8.0 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0083307,24,0.896415,Search Engineer with 7.8 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0039838,25,0.893762,Recommendation Systems Engineer with 4.9 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0020877,26,0.892488,Applied ML Engineer with 5.1 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0052682,27,0.891615,NLP Engineer with 6.6 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0042506,28,0.891131,Search Engineer with 4.2 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0006418,29,0.887115,Machine Learning Engineer with 5.7 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0077285,30,0.885486,Recommendation Systems Engineer with 5.5 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0045250,31,0.879593,Applied ML Engineer with 6.6 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0005260,32,0.876591,Senior NLP Engineer with 5.2 yrs; strong retrieval/ranking match; ranking/evaluation signal; production shipping experience.
+CAND_0096172,33,0.875642,NLP Engineer with 5.2 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0075574,34,0.873945,Machine Learning Engineer with 5.7 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0052328,35,0.872399,Recommendation Systems Engineer with 6.5 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0044855,36,0.868589,Senior Data Scientist with 6.6 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0054123,37,0.863110,Applied ML Engineer with 4.7 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0074225,38,0.858386,Machine Learning Engineer with 4.3 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0032807,39,0.856898,Machine Learning Engineer with 4.2 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0051292,40,0.855404,Applied ML Engineer with 5.2 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0039383,41,0.853205,Applied ML Engineer with 7.1 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0041568,42,0.852694,Search Engineer with 5.2 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0064904,43,0.850781,AI Engineer with 4.9 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0026532,44,0.850719,Recommendation Systems Engineer with 4.8 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0081686,45,0.850274,Search Engineer with 6.0 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0017960,46,0.849036,Recommendation Systems Engineer with 7.7 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0050454,47,0.839888,AI Engineer with 6.8 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0041610,48,0.839354,Recommendation Systems Engineer with 6.7 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0081852,49,0.839101,Senior Data Scientist with 5.9 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0099806,50,0.838015,AI Engineer with 4.6 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0027691,51,0.837787,NLP Engineer with 6.5 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0093883,52,0.837033,AI Research Engineer with 5.0 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0050876,53,0.836834,Applied ML Engineer with 6.0 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0011432,54,0.836314,Senior Data Scientist with 7.6 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0053591,55,0.835831,AI Engineer with 5.3 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0043860,56,0.835206,Junior ML Engineer with 6.1 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0091909,57,0.834861,Machine Learning Engineer with 6.9 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0046525,58,0.834379,Senior Machine Learning Engineer with 6.1 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0030348,59,0.831780,Machine Learning Engineer with 4.5 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0005649,60,0.831223,Senior Data Scientist with 7.4 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0051630,61,0.830792,Machine Learning Engineer with 6.0 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0072660,62,0.830174,Machine Learning Engineer with 7.1 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0042029,63,0.829656,Senior Data Scientist with 6.5 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0010257,64,0.829322,Senior Data Scientist with 6.5 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0018549,65,0.826015,Recommendation Systems Engineer with 6.8 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0047327,66,0.823825,Junior ML Engineer with 5.0 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0074735,67,0.823603,Applied ML Engineer with 5.5 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0032515,68,0.821474,Machine Learning Engineer with 5.1 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0020708,69,0.821396,Search Engineer with 4.2 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0065195,70,0.818755,Search Engineer with 5.1 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0075439,71,0.818029,Machine Learning Engineer with 4.3 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0061339,72,0.817787,Search Engineer with 4.2 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0065277,73,0.817263,Computer Vision Engineer with 6.3 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0067866,74,0.816267,Senior Software Engineer (ML) with 6.4 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0026640,75,0.814496,Computer Vision Engineer with 6.1 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0044222,76,0.814311,AI Engineer with 7.7 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0092255,77,0.813667,ML Engineer with 5.2 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0033861,78,0.813484,Senior NLP Engineer with 8.0 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0037160,79,0.813005,Data Scientist with 6.0 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0064270,80,0.812490,Applied ML Engineer with 4.2 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0037566,81,0.811887,Machine Learning Engineer with 6.9 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0024620,82,0.811582,AI Engineer with 5.9 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0010541,83,0.811531,AI Research Engineer with 6.2 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0069905,84,0.811232,Applied ML Engineer with 6.6 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0047721,85,0.811204,Senior Data Scientist with 7.0 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0009837,86,0.809996,Senior Data Scientist with 4.3 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0096142,87,0.809386,Applied ML Engineer with 5.0 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0022812,88,0.809355,Applied ML Engineer with 4.5 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0093193,89,0.805325,Senior Machine Learning Engineer with 7.9 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0012837,90,0.804212,Junior ML Engineer with 6.4 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0054100,91,0.803682,Junior ML Engineer with 6.0 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0099401,92,0.803140,NLP Engineer with 7.7 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0061655,93,0.802676,Machine Learning Engineer with 4.6 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0076163,94,0.801152,NLP Engineer with 6.9 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0015578,95,0.800193,AI Engineer with 5.4 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0067643,96,0.798164,AI Research Engineer with 6.0 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0040887,97,0.796369,Machine Learning Engineer with 4.7 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0025882,98,0.796224,Senior Software Engineer (ML) with 5.6 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0048558,99,0.795356,Data Scientist with 6.7 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
+CAND_0010149,100,0.795178,ML Engineer with 6.9 yrs; strong retrieval/ranking match; vector search/database exposure; ranking/evaluation signal.
